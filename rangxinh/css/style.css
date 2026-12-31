@@ -296,3 +296,69 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+/* Quy tắc gốc (Mobile < 764px) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.header-inner {
+  flex-direction: column;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.hero-img {
+  width: 100%;
+}
+
+.card {
+  flex: 1 1 100%;
+}
+
+.footer-inner {
+  flex-direction: column;
+}
+
+.footer-col {
+  flex: 1 1 100%;
+}
+
+/* Tablet (từ 764px trở lên) */
+@media screen and (min-width: 764px) {
+  .header-inner {
+    flex-direction: row;
+  }
+
+  .hero {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero-img {
+    width: 45%;
+  }
+
+  .card {
+    flex: 1 1 30%;
+  }
+}
+
+/* Desktop (từ 1024px trở lên) */
+@media screen and (min-width: 1024px) {
+  .footer-inner {
+    flex-direction: row;
+  }
+
+  .footer-col {
+    flex: 1 1 220px;
+  }
+}
